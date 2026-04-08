@@ -1,0 +1,5 @@
+{
+  "name": "Student Result Portal",
+  "description": "A secure portal to check student academic results using roll numbers.",
+  "requestFramePermissions": []
+}
